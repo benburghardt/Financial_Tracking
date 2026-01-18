@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyQt
+*.ui.py
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Machine Learning Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# User Data (IMPORTANT - Never commit personal financial data)
+data/
+statements/
+receipts/
+*.xlsx
+!templates/*.xlsx  # Allow template files only
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Claude
+.claude/
